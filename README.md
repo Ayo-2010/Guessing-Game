@@ -12,3 +12,11 @@ Files:
 - `style.min.css` / `style.css` — styles
 
 No server required; just open the HTML file locally.
+
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
